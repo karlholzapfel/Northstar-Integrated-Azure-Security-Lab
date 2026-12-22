@@ -1,0 +1,8 @@
+nsg,rule_name,priority,direction,source,destination,protocol,destination_port,action
+nsg-data,Deny-Web-to-Database,100,Inbound,10.20.1.0/24,10.20.3.0/24,TCP,1433,Deny
+nsg-data,Allow-App-to-Database,110,Inbound,10.20.2.0/24,10.20.3.0/24,TCP,1433,Allow
+nsg-data,Deny-Other-Data-Inbound,120,Inbound,*,10.20.3.0/24,*,*,Deny
+nsg-application,Allow-Web-to-App-HTTPS,100,Inbound,10.20.1.0/24,10.20.2.0/24,TCP,443,Allow
+nsg-application,Deny-Other-App-Inbound,110,Inbound,*,10.20.2.0/24,*,*,Deny
+nsg-web,Allow-Inet-to-Web-Inbound,100,Inbound,Internet,10.20.1.0/24,TCP,443,Allow
+nsg-web,Deny-Other-Inet-Inboud,110,Inbound,*,10.20.1.0/24,*,*,Deny

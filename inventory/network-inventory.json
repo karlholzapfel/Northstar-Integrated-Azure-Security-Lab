@@ -1,0 +1,32 @@
+
+{
+  "organization": "Northstar Financial Services",
+  "vnet": {
+    "name": "northstar-vnet",
+    "address_space": "10.20.0.0/16",
+    "subnets": [
+        
+    {"name": "web-subnet",
+    "address_prefix": "10.20.1.0/24",
+    "nsg": "nsg-web",
+    "workload": "northstar-web-01",
+    "private_ip": "10.20.1.4"
+    },
+       
+    {"name": "application-subnet",
+    "address_prefix": "10.20.2.0/24",
+    "nsg": "nsg-application",
+    "workload": "northstar-app-01" ,
+    "private_ip": "10.20.2.4"
+    },
+
+    {"name": "data-subnet",
+    "address_prefix": "10.20.3.0/24",
+    "nsg": "nsg-data",
+    "workload": "northstar-db-01",
+    "private_ip": "10.20.3.4"
+    }
+    
+    ]
+  }
+}

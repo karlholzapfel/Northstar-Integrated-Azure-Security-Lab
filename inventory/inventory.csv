@@ -1,0 +1,4 @@
+name,type,location,resource_group,tags
+rg-northstar-infrastructure,Microsoft.Resources/resourceGroups,eastus,rg-northstar-infrastructure,"{""Project"": ""Northstar"", ""Environment"": ""Lab"", ""Classification"": ""Synthetic"", ""Lifecycle"": ""Temporary"", ""Department"": ""Infrastructure""}"
+rg-northstar-security,Microsoft.Resources/resourceGroups,eastus,rg-northstar-security,"{""Project"": ""Northstar"", ""Environment"": ""Lab"", ""Classification"": ""Synthetic"", ""Lifecycle"": ""Temporary"", ""Department"": ""Security""}"
+rg-northstar-finance,Microsoft.Resources/resourceGroups,eastus,rg-northstar-finance,"{""Project"": ""Northstar"", ""Environment"": ""Lab"", ""Classification"": ""Synthetic"", ""Lifecycle"": ""Temporary"", ""Department"": ""Finance""}"

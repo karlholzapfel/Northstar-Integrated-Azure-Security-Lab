@@ -62,21 +62,21 @@ Establish measurable acceptance criteria and evidence requirements for the five 
 | CTL-014 | SR-010 | Analyze suspicious network service discovery activity | Expected network detection generated |
 | CTL-015 | SR-011, SR-012 | Correlate Python and KQL findings with source telemetry and asset inventory | Findings traceable to relevant events, identities and assets |
 
-## 4. Initial Validation Register
+## 4. Security Control Validation Register
 
 | Control ID | Observed Result | Evidence | Status |
 |---|---|---|---|
-| CTL-001 | Pending | Pending | Not tested |
-| CTL-002 | Pending | Pending | Not tested |
-| CTL-003 | Pending | Pending | Not tested |
+| CTL-001 | Approved metadata retained; unauthorized fields and tag values excluded. 9/9 tests passed. | vidence/sanitization-results.txt | Locally validated |
+| CTL-002 | Web-to-Data TCP 1433 denied. Deliberate misconfiguration detected and remediation verified. | evidence/network-regression-results.md | Simulated |
+| CTL-003 | Finance Analyst denied Infrastructure RG access. HTTP 403. | evidence/human-authorization-results.md | Live validated |
 | CTL-004 | Pending | Pending | Not tested |
 | CTL-005 | Pending | Pending | Not tested |
-| CTL-006 | Pending | Pending | Not tested |
+| CTL-006 | Three Azure resource groups and approved metadata successfully retrieved. Populated child resource discovery remains untested. | inventory/inventory.json, inventory/inventory.csv | Live validated — limited scope |
 | CTL-007 | Pending | Pending | Not tested |
-| CTL-008 | Pending | Pending | Not tested |
-| CTL-009 | Pending | Pending | Not tested |
-| CTL-010 | Pending | Pending | Not tested |
-| CTL-011 | Pending | Pending | Not tested |
+| CTL-008 | Web-to-Application TCP 443 permitted by local policy model. | evidence/network-validation-results.txt | Simulated |
+| CTL-009 | Application-to-Data TCP 1433 permitted by local policy model. | evidence/network-validation-results.txt | Simulated |
+| CTL-010 | Finance Analyst permitted Finance RG access. HTTP 200. | evidence/human-authorization-results.md | Live validated |
+| CTL-011 | Collector successfully retrieved three resource groups. Unauthorized Security RG tag modification denied. Out-of-scope reads and other write operations remain untested. | evidence/collector-authorization-results.txt, inventory/inventory.json | Live validated — limited scope |
 | CTL-012 | Pending | Pending | Not tested |
 | CTL-013 | Pending | Pending | Not tested |
 | CTL-014 | Pending | Pending | Not tested |

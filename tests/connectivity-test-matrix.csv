@@ -1,0 +1,7 @@
+test_id,source_ip,destination_ip,protocol,destination_port,expected_result,reason
+NSG-001,10.20.1.4,10.20.2.4,tcp,443,allow,when customers/users interact with the webpage and it communicates with application for processsing.
+NSG-002,10.20.1.4,10.20.3.4,tcp,1433,deny,the wabpage has no use for database access.
+NSG-003,10.20.2.4,10.20.3.4,tcp,1433,allow,the application will need access to data from the database to perform services.
+NSG-004,10.20.1.4,10.20.2.4,tcp,3389,deny,the web tier does not need to remotely control the application tier.
+NSG-005,10.20.2.4,10.20.3.4,tcp,3389,deny,the application tier does not need to remotely control the data tier.
+NSG-006,198.51.100.10,10.20.1.4,tcp,80,deny,the web tier only accepts Internet communication through port 443.
