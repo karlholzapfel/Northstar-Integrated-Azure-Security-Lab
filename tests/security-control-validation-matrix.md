@@ -69,18 +69,18 @@ Establish measurable acceptance criteria and evidence requirements for the five 
 | CTL-001 | Approved metadata retained; unauthorized fields and tag values excluded. 9/9 tests passed. | vidence/sanitization-results.txt | Locally validated |
 | CTL-002 | Web-to-Data TCP 1433 denied. Deliberate misconfiguration detected and remediation verified. | evidence/network-regression-results.md | Simulated |
 | CTL-003 | Finance Analyst denied Infrastructure RG access. HTTP 403. | evidence/human-authorization-results.md | Live validated |
-| CTL-004 | Pending | Pending | Not tested |
-| CTL-005 | Pending | Pending | Not tested |
+| CTL-004 | Duplicate record correctly rejected; 100 legitimate events retained. | evidence/telemetry-negative-test.json | Locally validated |
+| CTL-005 | DET-002 generated one expected authentication alert. | evidence/telemetry-integration-results.md | Simulated |
 | CTL-006 | Three Azure resource groups and approved metadata successfully retrieved. Populated child resource discovery remains untested. | inventory/inventory.json, inventory/inventory.csv | Live validated — limited scope |
 | CTL-007 | Pending | Pending | Not tested |
 | CTL-008 | Web-to-Application TCP 443 permitted by local policy model. | evidence/network-validation-results.txt | Simulated |
 | CTL-009 | Application-to-Data TCP 1433 permitted by local policy model. | evidence/network-validation-results.txt | Simulated |
 | CTL-010 | Finance Analyst permitted Finance RG access. HTTP 200. | evidence/human-authorization-results.md | Live validated |
 | CTL-011 | Collector successfully retrieved three resource groups. Unauthorized Security RG tag modification denied. Out-of-scope reads and other write operations remain untested. | evidence/collector-authorization-results.txt, inventory/inventory.json | Live validated — limited scope |
-| CTL-012 | Pending | Pending | Not tested |
-| CTL-013 | Pending | Pending | Not tested |
-| CTL-014 | Pending | Pending | Not tested |
-| CTL-015 | Pending | Pending | Not tested |
+| CTL-012 | 100 valid records accepted; invalid and malformed records correctly rejected. | evidence/telemetry-negative-test.json | Locally validated |
+| CTL-013 | 100 records converted; seven KQL runtime checks passed; 11 incident records inspected. | evidence/telemetry-integration-results.md | Simulated |
+| CTL-014 | DET-003 generated one expected network discovery alert. | evidence/telemetry-integration-results.md | Simulated |
+| CTL-015 | Two KQL alerts and four Python findings manually correlated with 11 synthetic source events. | evidence/telemetry-integration-results.md | Simulated |
 
 ## 5. Evidence Requirements
 

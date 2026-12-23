@@ -1,0 +1,156 @@
+{
+    "Metadata": {
+        "InputFile": "../ingestion/sample-data/processed/normalized-events.ndjson",
+        "InputFormat": "ndjson",
+        "GeneratedAt": "2026-12-23T19:07:51.264263Z"
+    },
+    "Validation": {
+        "TotalRecords": 100,
+        "ValidEvents": 100,
+        "InvalidEvents": 0,
+        "DuplicateEvents": 0,
+        "MalformedRecords": 0,
+        "EmptyRecords": 0
+    },
+    "Analysis": {
+        "TotalEvents": 100,
+        "EventTypes": {
+            "Authentication": 40,
+            "Network": 35,
+            "Endpoint": 25
+        },
+        "Severity": {
+            "Informational": 89,
+            "Low": 0,
+            "Medium": 5,
+            "High": 5,
+            "Critical": 1
+        },
+        "Authentication": {
+            "Total": 40,
+            "Success": 28,
+            "Failure": 12,
+            "Failure_rate": 30.0
+        },
+        "Network": {
+            "Total": 35,
+            "Allowed": 26,
+            "Denied": 9,
+            "Denial_rate": 25.71
+        },
+        "Endpoint": {
+            "Total": 25,
+            "Allowed": 23,
+            "Blocked": 1,
+            "Detected": 1
+        },
+        "EntityFrequency": {
+            "Username": {
+                "ns-soc01": 7,
+                "ns-secadmin01": 7,
+                "ns-infra01": 7,
+                "ns-finance01": 18,
+                "ns-auditor01": 6
+            },
+            "DeviceName": {
+                "NFS-WS-001": 8,
+                "NFS-WS-002": 8,
+                "NFS-WS-003": 7,
+                "NFS-WS-004": 7,
+                "NFS-WS-005": 7,
+                "NFS-WS-006": 7,
+                "NFS-WS-007": 7,
+                "NFS-WS-008": 6,
+                "NFS-WS-099": 11
+            },
+            "SourceIP": {
+                "10.20.4.20": 9,
+                "10.20.4.21": 9,
+                "10.20.4.22": 8,
+                "10.20.4.23": 8,
+                "10.20.4.24": 8,
+                "10.20.4.25": 8,
+                "10.20.4.26": 8,
+                "10.20.4.27": 8,
+                "198.51.100.25": 6,
+                "10.20.4.99": 5
+            },
+            "DestinationIP": {
+                "10.20.5.10": 40,
+                "10.20.1.4": 32,
+                "10.20.3.4": 3
+            },
+            "ProcessName": {
+                "explorer.exe": 23,
+                "suspicious.exe": 1,
+                "unknown_payload.exe": 1
+            }
+        }
+    },
+    "Detection": {
+        "TotalFindings": 4,
+        "Findings": [
+            {
+                "RuleId": "AUTH-001",
+                "Severity": "High",
+                "Description": "Potential brute-force activity",
+                "Entities": {
+                    "Username": "ns-finance01",
+                    "SourceIP": "198.51.100.25"
+                },
+                "EventIds": [
+                    "AUTH-0035",
+                    "AUTH-0036",
+                    "AUTH-0037",
+                    "AUTH-0038",
+                    "AUTH-0039"
+                ],
+                "StartTime": "2026-11-22T13:50:00Z",
+                "EndTime": "2026-11-22T13:54:00Z"
+            },
+            {
+                "RuleId": "NET-001",
+                "Severity": "Medium",
+                "Description": "Repeated network connection denials",
+                "Entities": {
+                    "SourceIP": "10.20.4.99"
+                },
+                "EventIds": [
+                    "NET-0033",
+                    "NET-0034",
+                    "NET-0035"
+                ],
+                "StartTime": "2026-11-22T15:40:00Z",
+                "EndTime": "2026-11-22T15:42:00Z"
+            },
+            {
+                "RuleId": "END-001",
+                "Severity": "High",
+                "Description": "Suspicious endpoint activity",
+                "Entities": {
+                    "DeviceName": "NFS-WS-099",
+                    "ProcessName": "suspicious.exe"
+                },
+                "EventIds": [
+                    "END-0024"
+                ],
+                "StartTime": "2026-11-22T17:00:00Z",
+                "EndTime": "2026-11-22T17:00:00Z"
+            },
+            {
+                "RuleId": "END-001",
+                "Severity": "Critical",
+                "Description": "Suspicious endpoint activity",
+                "Entities": {
+                    "DeviceName": "NFS-WS-099",
+                    "ProcessName": "unknown_payload.exe"
+                },
+                "EventIds": [
+                    "END-0025"
+                ],
+                "StartTime": "2026-11-22T17:01:00Z",
+                "EndTime": "2026-11-22T17:01:00Z"
+            }
+        ]
+    }
+}
