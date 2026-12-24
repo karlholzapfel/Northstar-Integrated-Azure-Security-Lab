@@ -72,7 +72,7 @@ Establish measurable acceptance criteria and evidence requirements for the five 
 | CTL-004 | Duplicate record correctly rejected; 100 legitimate events retained. | evidence/telemetry-negative-test.json | Locally validated |
 | CTL-005 | DET-002 generated one expected authentication alert. | evidence/telemetry-integration-results.md | Simulated |
 | CTL-006 | Three Azure resource groups and approved metadata successfully retrieved. Populated child resource discovery remains untested. | inventory/inventory.json, inventory/inventory.csv | Live validated — limited scope |
-| CTL-007 | Pending | Pending | Not tested |
+| CTL-007 | Identical snapshots produced no changes. Synthetic drift fixture correctly identified one addition, one removal and one modification despite identical resource counts. | evidence/inventory-unchanged-results.json; evidence/inventory-drift-results.json | Locally validated |
 | CTL-008 | Web-to-Application TCP 443 permitted by local policy model. | evidence/network-validation-results.txt | Simulated |
 | CTL-009 | Application-to-Data TCP 1433 permitted by local policy model. | evidence/network-validation-results.txt | Simulated |
 | CTL-010 | Finance Analyst permitted Finance RG access. HTTP 200. | evidence/human-authorization-results.md | Live validated |

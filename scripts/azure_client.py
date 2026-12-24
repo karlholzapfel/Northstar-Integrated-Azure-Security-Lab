@@ -51,5 +51,3 @@ if __name__ == "__main__":
 
     for group in groups:
         print(group)
-
-    print(f"\nInventory records retrieved: {len(groups)}")

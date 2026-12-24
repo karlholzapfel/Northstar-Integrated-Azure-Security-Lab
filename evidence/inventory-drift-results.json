@@ -1,0 +1,64 @@
+﻿{
+    "baseline_count": 3,
+    "current_count": 3,
+    "added": [
+        {
+            "name": "rg-northstar-operations",
+            "type": "Microsoft.Resources/resourceGroups",
+            "location": "eastus",
+            "resource_group": "rg-northstar-operations",
+            "tags": {
+                "Project": "Northstar",
+                "Environment": "Lab",
+                "Classification": "Synthetic",
+                "Lifecycle": "Temporary",
+                "Department": "Operations"
+            }
+        }
+    ],
+    "removed": [
+        {
+            "name": "rg-northstar-finance",
+            "type": "Microsoft.Resources/resourceGroups",
+            "location": "eastus",
+            "resource_group": "rg-northstar-finance",
+            "tags": {
+                "Project": "Northstar",
+                "Environment": "Lab",
+                "Classification": "Synthetic",
+                "Lifecycle": "Temporary",
+                "Department": "Finance"
+            }
+        }
+    ],
+    "modified": [
+        {
+            "before": {
+                "name": "rg-northstar-security",
+                "type": "Microsoft.Resources/resourceGroups",
+                "location": "eastus",
+                "resource_group": "rg-northstar-security",
+                "tags": {
+                    "Project": "Northstar",
+                    "Environment": "Lab",
+                    "Classification": "Synthetic",
+                    "Lifecycle": "Temporary",
+                    "Department": "Security"
+                }
+            },
+            "after": {
+                "name": "rg-northstar-security",
+                "type": "Microsoft.Resources/resourceGroups",
+                "location": "eastus",
+                "resource_group": "rg-northstar-security",
+                "tags": {
+                    "Project": "Northstar",
+                    "Environment": "Lab",
+                    "Classification": "Synthetic",
+                    "Lifecycle": "Permanent",
+                    "Department": "Security"
+                }
+            }
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+[
+    {
+        "name": "rg-northstar-infrastructure",
+        "type": "Microsoft.Resources/resourceGroups",
+        "location": "eastus",
+        "resource_group": "rg-northstar-infrastructure",
+        "tags": {
+            "Project": "Northstar",
+            "Environment": "Lab",
+            "Classification": "Synthetic",
+            "Lifecycle": "Temporary",
+            "Department": "Infrastructure"
+        }
+    },
+    {
+        "name": "rg-northstar-security",
+        "type": "Microsoft.Resources/resourceGroups",
+        "location": "eastus",
+        "resource_group": "rg-northstar-security",
+        "tags": {
+            "Project": "Northstar",
+            "Environment": "Lab",
+            "Classification": "Synthetic",
+            "Lifecycle": "Permanent",
+            "Department": "Security"
+        }
+    },
+    {
+        "name": "rg-northstar-operations",
+        "type": "Microsoft.Resources/resourceGroups",
+        "location": "eastus",
+        "resource_group": "rg-northstar-operations",
+        "tags": {
+            "Project": "Northstar",
+            "Environment": "Lab",
+            "Classification": "Synthetic",
+            "Lifecycle": "Temporary",
+            "Department": "Operations"
+        }
+    }
+]
